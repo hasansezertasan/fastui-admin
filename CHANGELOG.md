@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.0](https://github.com/hasansezertasan/fastui-admin/compare/v0.2.0...v0.3.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* drop Python 3.10 support ([#75](https://github.com/hasansezertasan/fastui-admin/issues/75))
+
+### 🐛 Bug Fixes
+
+* **deps:** lock opentelemetry-api 1.45.3 and dnspython 2.9.2 for CVE-2026-126360 and CVE-2026-128089 ([#94](https://github.com/hasansezertasan/fastui-admin/issues/94)) ([a2af11b](https://github.com/hasansezertasan/fastui-admin/commit/a2af11b892d5ae0045f87ce7798540dd596824fb))
+
+
+### 🔧 Chores
+
+* drop Python 3.10 support ([#75](https://github.com/hasansezertasan/fastui-admin/issues/75)) ([2a18d71](https://github.com/hasansezertasan/fastui-admin/commit/2a18d71aa886c2c1154fa0bd03c4c25292a9ee32))
+
 ## [0.2.0](https://github.com/hasansezertasan/fastui-admin/compare/v0.1.0...v0.2.0) (2026-10-18)
 
 
