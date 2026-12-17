@@ -39,7 +39,7 @@ jobs:
         run: |
           body="$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq .body)"
           stripped="$(printf '%s' "${body}" | python3 -c 'import re,sys; print(re.sub(r"<!-- ignore-task-list-start -->[\s| ]*(- \[[x| ]\] .+[\s| ]*)+<!-- ignore-task-list-end -->", "", sys.stdin.read()))')"
-          if printf '%s' "${stripped}" | grep -Eq -- '- \[[ ]\].+'; then
+          if grep -Eq -- '- \[[ ]\].+' <<<"${stripped}"; then
             echo "::error::Unticked task-list boxes remain — tick every PR task-list box."
             exit 1
           fi
