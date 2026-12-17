@@ -78,3 +78,17 @@ before opening one:
   body) unless it carries the `no-issue` label. Enforced by
   `check-linked-issues.yml`, which auto-skips PRs opened by a bot account (login
   ending in `[bot]`) — don't fabricate an issue reference for those.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues on hasansezertasan/fastui-admin (via `gh`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default roles: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
