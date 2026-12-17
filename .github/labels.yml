@@ -67,3 +67,32 @@
 - name: area:deps
   color: 0366d6
   description: Dependency declarations or lockfile
+# Triage roles used by the agent skills (see docs/agents/triage-labels.md).
+- name: needs-triage
+  color: fbca04
+  description: Maintainer needs to evaluate this issue
+- name: needs-info
+  color: d876e3
+  description: Waiting on reporter for more information
+- name: ready-for-agent
+  color: 0e8a16
+  description: Fully specified, ready for an AFK agent
+- name: ready-for-human
+  color: 1d76db
+  description: Requires human implementation
+# Wayfinder map and ticket types (see docs/agents/issue-tracker.md).
+- name: wayfinder:map
+  color: c5def5
+  description: Wayfinder map issue holding notes, decisions, and open questions
+- name: wayfinder:research
+  color: bfd4f2
+  description: Wayfinder research ticket
+- name: wayfinder:prototype
+  color: d4c5f9
+  description: Wayfinder prototype ticket
+- name: wayfinder:grilling
+  color: fef2c0
+  description: Wayfinder grilling ticket
+- name: wayfinder:task
+  color: bfdadc
+  description: Wayfinder task ticket
